@@ -1,0 +1,17 @@
+{
+  "name": "LinkNote",
+  "short_name": "LinkNote",
+  "description": "로컬 우선 마크다운 노트 · 실시간 협업 · 지식 그래프 워크스페이스",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2383e2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

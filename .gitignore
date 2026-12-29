@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Databases & local vault test data
+*.db
+*.db-wal
+*.db-shm
+
+# macOS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# BLA build hardening
+.blarc
+.bla-hardened/
+.bla-manifest.json
+
+# Local sync-server dev secrets & wrangler state
+sync-server/.dev.vars
+sync-server/.wrangler/
+
+
+sync-server/.release-*.toml
+sync-server/.dev.vars.*

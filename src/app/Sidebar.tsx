@@ -393,7 +393,7 @@ export function Sidebar({ navigation }: { navigation: Navigation }) {
             L
           </span>
           <span className="text-[14px] font-bold tracking-tight text-[var(--text-primary)]">
-            LinkNote
+            레베카노트
           </span>
         </button>
         {layout !== 'mobile' && (

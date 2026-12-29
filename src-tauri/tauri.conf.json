@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "LinkNote",
+  "productName": "레베카노트",
   "version": "0.1.0",
   "identifier": "org.linknote.app",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "LinkNote",
+        "title": "레베카노트",
         "width": 1280,
         "height": 800,
         "minWidth": 800,

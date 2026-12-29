@@ -1,6 +1,6 @@
 {
-  "name": "LinkNote",
-  "short_name": "LinkNote",
+  "name": "레베카노트",
+  "short_name": "레베카노트",
   "description": "로컬 우선 마크다운 노트 · 실시간 협업 · 지식 그래프 워크스페이스",
   "start_url": "/",
   "display": "standalone",

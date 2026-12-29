@@ -89,7 +89,7 @@ export function saveBackupConfig(config: GoogleDriveBackupConfig): void {
   }
 }
 
-function check(condition: unknown, message = '올바른 LinkNote 백업 파일이 아닙니다.'): asserts condition {
+function check(condition: unknown, message = '올바른 레베카노트 백업 파일이 아닙니다.'): asserts condition {
   if (!condition) throw new Error(message);
 }
 
@@ -343,7 +343,7 @@ export async function uploadBundleToGoogleDrive(
   accessToken: string,
   bundle: VaultBackupBundle
 ): Promise<{ fileId: string; name: string }> {
-  const fileName = `LinkNote_Backup_${new Date(bundle.exportedAt).toISOString().slice(0, 10)}.json`;
+  const fileName = `레베카노트_Backup_${new Date(bundle.exportedAt).toISOString().slice(0, 10)}.json`;
   const metadata = {
     name: fileName,
     mimeType: 'application/json',

@@ -1,4 +1,4 @@
-# LinkNote Worker 환경 분리
+# 레베카노트 Worker 환경 분리
 
 로컬 개발은 `npm run dev`로 시작한다. 기본 `wrangler.toml`의 D1과 R2는 개발용이며 로컬 에뮬레이터를 사용한다. 개발 비밀값은 추적되지 않는 `.dev.vars`에 둔다.
 

@@ -746,7 +746,7 @@ async function handlePublicPage(env: Env, rawSlug: string): Promise<Response> {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>${escapeHtml(page.title)} · LinkNote</title>
+  <title>${escapeHtml(page.title)} · 레베카노트</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; background: #ffffff; color: #191919; margin: 0; padding: 2.5rem 1.25rem; line-height: 1.75; }
     main { max-width: 720px; margin: 0 auto; }
@@ -757,7 +757,7 @@ async function handlePublicPage(env: Env, rawSlug: string): Promise<Response> {
 </head>
 <body>
   <main>
-    <div class="meta">LinkNote 읽기 전용 공유 페이지 · ${escapeHtml(page.title)}</div>
+    <div class="meta">레베카노트 읽기 전용 공유 페이지 · ${escapeHtml(page.title)}</div>
     ${renderMarkdownAsHtml(page.markdown)}
   </main>
 </body>

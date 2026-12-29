@@ -101,7 +101,7 @@ export function exportNoteAsPdf(note: NoteDocument): void {
 </head>
 <body>
   <h1 class="doc-title">${escapeHtml(note.title)}</h1>
-  <div class="meta">${escapeHtml(note.filePath)} · LinkNote</div>
+  <div class="meta">${escapeHtml(note.filePath)} · 레베카노트</div>
   ${markdownToSimpleHtml(note.content)}
 </body>
 </html>`;
@@ -139,7 +139,7 @@ export async function exportNoteAsImage(
     <div style="font-size:30px;font-weight:700;letter-spacing:-0.025em;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #eaeae6;">${escapeHtml(note.title)}</div>
     <div style="font-size:15px;">${markdownToSimpleHtml(note.content)}</div>
     <div style="margin-top:28px;padding-top:12px;border-top:1px solid #eaeae6;font-size:11px;color:#8f8e8a;display:flex;justify-content:space-between;">
-      <span>LinkNote</span>
+      <span>레베카노트</span>
       <span>${new Date().toLocaleDateString('ko-KR')}</span>
     </div>
   `;
@@ -199,7 +199,7 @@ export function parseMarkdownToSlides(note: NoteDocument): SlideSection[] {
 export async function exportNoteAsPptx(note: NoteDocument): Promise<void> {
   const pptx = new PptxGenJS();
   pptx.layout = 'LAYOUT_WIDE';
-  pptx.author = 'LinkNote';
+  pptx.author = '레베카노트';
   pptx.title = note.title;
 
   // Title slide
@@ -223,7 +223,7 @@ export async function exportNoteAsPptx(note: NoteDocument): Promise<void> {
     color: '191919',
     fontFace: 'Apple SD Gothic Neo',
   });
-  cover.addText(`${note.filePath} · LinkNote`, {
+  cover.addText(`${note.filePath} · 레베카노트`, {
     x: 0.8,
     y: 3.7,
     w: 11.5,

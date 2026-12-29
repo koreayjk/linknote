@@ -187,7 +187,7 @@ export function Workspace({ navigation }: { navigation: Navigation }) {
               L
             </div>
             <h1 className="text-lg font-bold tracking-tight text-[var(--text-primary)]">
-              LinkNote
+              레베카노트
             </h1>
             <p className="mt-1.5 max-w-sm text-xs leading-relaxed text-[var(--text-secondary)]">
               {vaultReady

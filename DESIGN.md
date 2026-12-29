@@ -1,4 +1,4 @@
-# LinkNote Design System — Clean Canvas
+# 레베카노트 Design System — Clean Canvas
 
 > **Aesthetic Direction**: *Clean Canvas (Notion × Apple Notes)* — Pure white writing canvas (`#FFFFFF`), warm stone-gray sidebars (`#F7F7F5`), crisp 1px hairline borders (`#EAEAE6`), deep ink typography (`#191919`), and a single signature blue accent (`#2383E2`). Light mode default with instant Warm Charcoal dark mode (`#191919` / `#202020`).
 
